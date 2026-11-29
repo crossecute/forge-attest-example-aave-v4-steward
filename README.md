@@ -26,7 +26,7 @@ the queued transaction or RPC dependency as potentially compromised. The
 signer performs these checks without AI assistance.
 
 Forge Attest derives each child approval from the same parent transaction, so
-child signers can check both hashes. The demo uses v1.4.0 to reproduce Ethereum
+child signers can check both hashes. The demo uses v1.4.1 to reproduce Ethereum
 nonce 447 from historical calldata and verify both child approvals. It also
 intercepts the demo's `safe-utils` request locally and verifies that it yields
 the same parent hash.
@@ -45,7 +45,7 @@ git submodule update --init
 git -C lib/aave-address-book submodule update --init lib/aave-v4
 forge test
 git clone https://github.com/crossecute/forge-attest.git ../forge-attest
-git -C ../forge-attest checkout --detach 9e76385ac2f96f171ceb9391cf9e8298e2d408cf # v1.4.0
+git -C ../forge-attest checkout --detach ac95bde3d0bf30530bf0140e63f69887bf663720 # v1.4.1
 ../forge-attest/attest.sh --config attest.toml --require-live
 ```
 
